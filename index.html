@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAPLOY SHOP ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+* { box-sizing:border-box; margin:0; padding:0; }
+
+body {
+  font-family:'Kanit',sans-serif;
+  background:#f9f6ff;
+  color:#655a79;
+}
+
+header {
+  background:linear-gradient(120deg,#d9eaff,#f9dff0,#e9dcff);
+  padding:30px 20px;
+  text-align:center;
+  border-radius:0 0 30px 30px;
+}
+
+.logo {
+  font-size:30px;
+  font-weight:700;
+  color:#8065b5;
+}
+
+header p { margin-top:5px; font-size:13px; }
+
+nav {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px 5px;
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:5;
+}
+
+nav a {
+  text-decoration:none;
+  color:#8c78ac;
+  font-size:13px;
+}
+
+.hero {
+  margin:22px 15px;
+  padding:30px 20px;
+  border-radius:22px;
+  text-align:center;
+  background:linear-gradient(135deg,#e1edff,#fce4f0,#eee4ff);
+}
+
+.hero h1 { font-size:25px; color:#8065b5; }
+.hero p { font-size:13px; margin:10px 0 18px; }
+
+.btn {
+  display:inline-block;
+  padding:10px 22px;
+  border-radius:30px;
+  background:#a98bd5;
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+section { padding:20px 16px; }
+
+.heading {
+  text-align:center;
+  font-size:21px;
+  color:#9278bd;
+  margin-bottom:18px;
+}
+
+.products {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:13px;
+}
+
+.card {
+  background:white;
+  border-radius:17px;
+  padding:11px;
+  box-shadow:0 3px 12px #c9b8dc30;
+}
+
+.card img {
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:12px;
+  background:#eee5fa;
+}
+
+.card h3 { font-size:14px; margin-top:10px; }
+.card p { font-size:12px; color:#a08db8; margin:5px 0; }
+
+.price {
+  color:#e18eb8;
+  font-weight:600;
+  font-size:15px;
+}
+
+.status {
+  display:inline-block;
+  background:#e5f6eb;
+  color:#65a77b;
+  border-radius:20px;
+  padding:3px 10px;
+  font-size:11px;
+  margin:7px 0;
+}
+
+.buy {
+  display:block;
+  text-align:center;
+  background:#e9ddfa;
+  color:#8065b5;
+  padding:8px;
+  border-radius:20px;
+  text-decoration:none;
+  font-size:12px;
+  margin-top:8px;
+}
+
+.about {
+  background:white;
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  font-size:13px;
+  line-height:2;
+}
+
+.contact {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.contact a {
+  text-decoration:none;
+  text-align:center;
+  padding:12px;
+  border-radius:25px;
+  background:#f0e7ff;
+  color:#8167ad;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  font-size:12px;
+  color:#a899ba;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">♡ PAPLOY SHOP ♡</div>
+  <p>Welcome to my little shop ✿</p>
+</header>
+
+<nav>
+  <a href="#home">หน้าหลัก</a>
+  <a href="#products">สินค้า</a>
+  <a href="#about">เกี่ยวกับร้าน</a>
+  <a href="#contact">ติดต่อ</a>
+</nav>
+
+<div class="hero" id="home">
+  <h1>Welcome to PAPLOY SHOP ♡</h1>
+  <p>ร้านขายไอดีเกมและสินค้าออนไลน์<br>
+  ขอบคุณที่แวะมาอุดหนุนกันนะคะ</p>
+  <a href="#products" class="btn">เลือกชมสินค้า ♡</a>
+</div>
+
+<section id="products">
+  <h2 class="heading">✿ สินค้าของทางร้าน ✿</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://placehold.co/400x400/eadfff/8b72ad?text=Product+1" alt="สินค้า 1">
+      <h3>ไอดีเกมตัวอย่าง 01</h3>
+      <p>รายละเอียดสินค้า เพิ่มเติมเร็ว ๆ นี้</p>
+      <div class="price">฿ XXX</div>
+      <span class="status">● ว่าง</span>
+      <a href="#contact" class="buy">สอบถามสินค้า</a>
+    </div>
+
+    <div class="card">
+      <img src="https://placehold.co/400x400/fce0ed/bb80a0?text=Product+2" alt="สินค้า 2">
+      <h3>ไอดีเกมตัวอย่าง 02</h3>
+      <p>รายละเอียดสินค้า เพิ่มเติมเร็ว ๆ นี้</p>
+      <div class="price">฿ XXX</div>
+      <span class="status">● ว่าง</span>
+      <a href="#contact" class="buy">สอบถามสินค้า</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="heading">♡ About Us ♡</h2>
+  <div class="about">
+    ยินดีต้อนรับสู่ PAPLOY SHOP<br>
+    ร้านค้าเล็ก ๆ ที่ตั้งใจดูแลลูกค้าทุกคน<br>
+    ขอบคุณสำหรับการสนับสนุนค่ะ ♡
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="heading">♡ Contact Us ♡</h2>
+  <div class="contact">
+    <a href="https://line.me/" target="_blank">LINE ติดต่อร้าน</a>
+    <a href="https://discord.com/" target="_blank">DISCORD</a>
+    <a href="https://facebook.com/" target="_blank">FACEBOOK</a>
+  </div>
+</section>
+
+<footer>
+  ♡ PAPLOY SHOP ♡<br>
+  Thank you for your support!
+</footer>
+
+</body>
+</html>
